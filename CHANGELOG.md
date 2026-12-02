@@ -6,6 +6,12 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-02
+
+### Fixed
+- "Blocked until" chip on the overview is now readable in dark mode (text and lock icon
+  use the matching on-container color).
+
 ## [1.0.1] - 2026-11-25
 
 ### Changed
