@@ -312,7 +312,13 @@ private fun EntryCard(
                         },
                     colors =
                         if (highlight) {
-                            AssistChipDefaults.assistChipColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)
+                            // Label and icon must use the matching "on" color, otherwise the chip's
+                            // defaults (onSurface / primary) are light-on-light in dark mode.
+                            AssistChipDefaults.assistChipColors(
+                                containerColor = MaterialTheme.colorScheme.tertiaryContainer,
+                                labelColor = MaterialTheme.colorScheme.onTertiaryContainer,
+                                leadingIconContentColor = MaterialTheme.colorScheme.onTertiaryContainer,
+                            )
                         } else {
                             AssistChipDefaults.assistChipColors()
                         },
